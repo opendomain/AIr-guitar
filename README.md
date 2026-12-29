@@ -19,7 +19,8 @@ Choose **Real drums** and press **Teach my drums**. The app asks for one drum at
 
 After that, the microphone recognizes each drum, including two hit together, and plays its pad. The recorder and Garage band both work this way. Games leave out cues for drums you haven't taught.
 
-- Wear headphones if you play a drum track or cue sounds, or the microphone will hear them as your drums.
+- Each hit also plays its pad's sound, mixed with the sound of your kit. Choose a different drum kit or import samples to change it, or turn off **Play the pad sounds along with my drums** to hear only your kit.
+- Headphones work best. The app ignores the echo of its own sounds at normal volume, but through loud speakers the microphone can mistake them, or a drum track, for your drums.
 - A quiet hat under a ringing crash usually can't be heard.
 - The app saves a short list of numbers describing each drum's sound in your browser, not a recording. **Forget my drums** deletes it.
 

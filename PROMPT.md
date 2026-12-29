@@ -30,7 +30,8 @@ Build **AIr guitar**, a tabletop drum studio that runs entirely in the browser. 
 - Let any drum, cymbal or sound stand in for any pad. Allow skipping, going back, re-teaching one drum, and going round again to add softer and harder examples.
 - Recognize two drums hit together. Ignore voices and other sounds that are not drums. Warn when two taught drums sound alike.
 - Remember the kit in the browser as numeric sound profiles, never as recordings, with a button to forget it.
-- Do not play the app's own sounds over the real drums.
+- Play each pad's sound along with the real drum the microphone hears. This is on by default, with an option to turn it off that is remembered.
+- Start the pad sound as soon as the drum is clear, about 40 ms after the hit. Ignore the microphone's echo of the app's own sounds so they never set off more hits, and suggest headphones if it keeps hearing them.
 - Only say the app is listening once microphone audio is actually arriving.
 
 ### Drum tracks and cues
@@ -78,3 +79,5 @@ Short confirmations such as "yes" are left out.
 4. > allow the ability to use a drum track that is played along with the sound effects.  add a button to anaylze the drum track for each drum pad sound effect and the timing to make a standardized exportable file for cues.  allow the use of a cue file to drive the pads with the use of the user interaction.  also create the ability to do a "garage band" game play - where each next pad in the cue is highlighted until it is hit.  it each is hit in time, add points.  find some famous drum solos to add
 
 5. > allow the use of the microphone so the player can play a real drums - the camera would not hit the pads in this case.  The use could play the game using a phyicical drum kit.  allow someone to set which drum or cymbol sound is the expected pad sound.  ask the user in a series - for example: hit a "kick" - once the sound is heard, it would move to the snare ans so on.
+
+6. > when using a real drum, allow an option to use the sounds of the pads with the captured sounds from the microphone. this is the default behavior
