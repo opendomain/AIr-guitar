@@ -7,10 +7,21 @@ Tabletop drum studio that runs in the browser. Point a webcam at your table and 
 ## Features
 
 - Hybrid, camera-only and mic-only detection, plus mouse, touch and keyboard (`Q W E R` / `A S D F`)
+- Real drums: play a physical drum kit through the microphone, with no camera
 - Acoustic, electronic and percussion kits, with custom sample import
 - Recorder with playback and MIDI export
 - Metronome
 - Garage band: play along with a drum track, turn it into cues, and score points by hitting each highlighted pad in time
+
+## Real drums
+
+Choose **Real drums** and press **Teach my drums**. The app asks for one drum at a time ("Hit your kick drum"), and moves to the next as soon as it hears a hit. Skip any drum you don't have, or use any other drum, cymbal or sound for a pad. You can change one drum later, or go round again to add softer and harder examples.
+
+After that, the microphone recognizes each drum, including two hit together, and plays its pad. The recorder and Garage band both work this way. Games leave out cues for drums you haven't taught.
+
+- Wear headphones if you play a drum track or cue sounds, or the microphone will hear them as your drums.
+- A quiet hat under a ringing crash usually can't be heard.
+- The app saves a short list of numbers describing each drum's sound in your browser, not a recording. **Forget my drums** deletes it.
 
 ## Garage band
 
